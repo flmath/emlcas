@@ -1,0 +1,13 @@
+[package]
+name = "emlcas"
+version = "0.1.0"
+edition = "2021"
+authors = ["Mathias Green <flmathematic@gmail.com>"]
+description = "EML-first symbolic integration CAS combining Odrzywolek EML tree simplification with FriCAS exp/ln Risch algorithms"
+license = "GPL-3.0-only"
+
+[[bin]]
+name = "emlcas"
+path = "src/bin/emlcas.rs"
+
+[dependencies]
